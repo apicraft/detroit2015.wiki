@@ -10,7 +10,7 @@ Are you a session convener? Here is a [[Sample Page]].
 
 ### 10:30 - 12:00
 
-* [[Session Name]]
+* [[Server-side Abstractions]] (Room #1)
 * [[Session Name]]
 * [[Session Name]]
 
