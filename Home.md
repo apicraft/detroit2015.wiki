@@ -12,7 +12,7 @@ Are you a session convener? Here is a [[Sample Page]].
 
 * [[Server-side Abstractions]] (Room #1)
 * [[Session Name]]
-* [[Session Name]]
+* [[API Tooling]] (Room #3)
 
 ### 1:30 PM - 3:00 PM
 
