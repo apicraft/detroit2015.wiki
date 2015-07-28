@@ -11,7 +11,7 @@ Chris Busse (@busse) ... (add your names here, people!)
 * RAML, Swagger, UML...
 * For documentation: Annotations in Code? []Y []N
 * RAML linter... RAMLint(?) ideally setup so that build can pass/fail based on that
-* BDD - Mocha & Chai - descriptive JS with dot notation for natural test writing
+* BDD - [Mocha](http://mochajs.org/) & [Chai](http://chaijs.com/) - descriptive JS with dot notation for natural test writing
 * Read More: Steve Klavnic(?) blog post from last year on testing
 * Using single page app to pull GHE repos and audit their structure and files to make sure projects are meeting internal standards - this is a tool Josh expects to invest in more
 * Make the output easily viewable so that devs can work more proactively
