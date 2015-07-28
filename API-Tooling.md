@@ -1,10 +1,10 @@
 ## Convener
 
-Josh K.
+Josh Kalis (@kalisjoshua)
 
 ## Attendees
 
-Chris Busse (@busse) ...
+Chris Busse (@busse) ... (add your names here, people!)
 
 ## Notes
 
