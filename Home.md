@@ -10,7 +10,7 @@ Are you a session convener? Here is a [[Sample Page]].
 
 ### 10:30 - 12:00
 
-* [[Server-side Abstractions]] (Room #1)
+* [[Server-side-Abstractions-for-Hypermedia-APIs]] (Room #1)
 * [[Session Name]]
 * [[API Tooling]] (Room #3)
 
