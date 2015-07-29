@@ -35,7 +35,7 @@ Are you a session convener? Here is a [[Sample Page]].
 
 ### 10:30 - 12:00
 
-* [[Session Name]]
+* [Let's Talk 2.0](https://github.com/apicraft/detroit2015/wiki/Lets-Talk-2.0) (Room #0)
 * [[Session Name]]
 * [[Session Name]]
 
