@@ -34,3 +34,5 @@ Chris Busse (@busse) ... (add your names here, people!)
 * Mashing up external data sources with your own? Mashape
 
 EOF
+
+* From Lorinda Brandon: I wasn't at this session but SmartBear also has an API Virtualization tool called ServiceV. Desktop app that does mocking and server-side simulations. Can ingest Swagger definitions, as well as RAML/WADL/WSDL/Blueprint and generate virtual APIs.
