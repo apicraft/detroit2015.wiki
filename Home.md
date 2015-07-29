@@ -29,7 +29,7 @@ Are you a session convener? Here is a [[Sample Page]].
 ## Day 2
 
 ### 9:00 - 10:30
-* [[Session Name]]
+* [[3rd-Party API Consumption]] (Room #6)
 * [[Session Name]]
 * [[Session Name]]
 
