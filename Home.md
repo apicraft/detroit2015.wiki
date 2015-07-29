@@ -22,7 +22,6 @@ Are you a session convener? Here is a [[Sample Page]].
 
 ### 3:00 - 4:30
 
-* [[API User Experience and SSO]] (Room #6)
 * [[Session Name]]
 * [[Session Name]]
 
@@ -44,6 +43,7 @@ Are you a session convener? Here is a [[Sample Page]].
 * [[Session Name]]
 * [[Session Name]]
 * [[Session Name]]
+* [[API User Experience and SSO]] (Room #6)
 
 ### 3:00 - 4:30
 
