@@ -22,7 +22,7 @@ Are you a session convener? Here is a [[Sample Page]].
 
 ### 3:00 - 4:30
 
-* [[Session Name]]
+* [[API User Experience and SSO]] (Room #6)
 * [[Session Name]]
 * [[Session Name]]
 
