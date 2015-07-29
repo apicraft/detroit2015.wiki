@@ -16,7 +16,7 @@ Are you a session convener? Here is a [[Sample Page]].
 
 ### 1:30 PM - 3:00 PM
 
-* [[Session Name]]
+* [[Hypermedia Clients]] (Room #5)
 * [[Session Name]]
 * [[Microservices]] (Room #4)
 
