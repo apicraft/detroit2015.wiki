@@ -25,6 +25,10 @@ He is interested in building a reference client application that will take full 
 * explore various paths to hypermedia adoption by client developers
 * demonstrate the value proposition to internal client application developers
 
-The goal of this session was to share experiences building hypermedia clients, common design patterns that emerged, technical and cultural challenges and various adoption strategies that worked. Another interest was sharing reference implementations and common libraries out there.
+The goal of this session was to share experiences building hypermedia clients, common abstractions and design patterns that emerged, technical and cultural challenges and various adoption strategies that worked.
+
+Another goal was to share experiences building production hypermedia client implementations.
 
 ### Details
+
+****
