@@ -4,8 +4,9 @@ Josh Kalis (@kalisjoshua)
 
 ## Attendees
 
-Chris Busse (@busse) ... (add your names here, people!)
-Jason Hammond (@hammondjm)
+Chris Busse (@busse) ... (add your names here, people!)  
+Jason Hammond (@hammondjm)  
+Bryan Barnard (@nardbard)  
 
 ## Notes
 
