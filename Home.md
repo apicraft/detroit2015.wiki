@@ -31,9 +31,9 @@ Are you a session convener? Here is a [[Sample Page]].
 ## Day 2
 
 ### 9:00 - 10:30
+* [Should you break REST for your own purpose?](https://github.com/apicraft/detroit2015/wiki/Should-you-break-REST-for-your-own-purpose%3F) (Room #2)
 * [[3rd-Party API Consumption]] (Room #6)
 * [[Modeling APIs for IoT]]
-* [[Session Name]]
 
 ### 10:30 - 12:00
 
