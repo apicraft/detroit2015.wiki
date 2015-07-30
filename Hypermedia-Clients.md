@@ -1,12 +1,23 @@
 ***
-**Convener**: Dennis Loktionov ([@loktionoff](https://twitter.com/loktionoff))
-
-**Experience with Hypermedia**: Built couple of hypermedia APIs using HAL and experimented with some of the other representation formats. No experience building hypermedia clients yet.
-***
+```
+{
+  "title": "Hypermedia Clients",
+  "convener": {
+    "name": "Dennis Loktionov",
+    "twitter": "@loktionoff"
+  },
+  "Attendees": [
+    
+  ]
+}
+```
 
 ### Gist
 
-One of the challenges that Dennis has experienced first-hand is that client developers (both internal and external) are not interested in building clients that take advantage of hypermedia capabilities provided by the server. 
+One of the challenges that Dennis has experienced first-hand is that client developers (both internal and external) have no interest in building clients that take advantage of hypermedia capabilities provided by the API. 
+Explaining the value proposition is usually not enough to get developers consuming the API enthusiastic about it.
+
+Providing a reference client implementation that takes advantage of hypermedia and demonstrates the benefits of REST architectural style is the first step towards an increase in adoption as it can encourage client developers to take the leap of faith. 
 
 He is interested in building a reference client application that will take full advantage of a hypermedia API to:
 * understand the effort involved in building one
@@ -14,7 +25,6 @@ He is interested in building a reference client application that will take full 
 * explore various paths to hypermedia adoption by client developers
 * demonstrate the value proposition to internal client application developers
 
-The goal of this session was to share "hypermedia trenches" experiences building clients, common design patterns that emerged, technical and cultural challenges and various adoption strategies that worked. Another interest was sharing reference implementations and common libraries out there.
+The goal of this session was to share experiences building hypermedia clients, common design patterns that emerged, technical and cultural challenges and various adoption strategies that worked. Another interest was sharing reference implementations and common libraries out there.
 
 ### Details
-
