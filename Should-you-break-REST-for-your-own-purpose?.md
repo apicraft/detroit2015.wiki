@@ -1,3 +1,9 @@
+## Convener
+
+Mike Baker
+
+## Notes
+
 * Motivating question was around GET requests with a payload, which some well-known APIs have started supporting
 * Generally, this is seen as BAD
 * The specs don't explicitly forbid it, but the way in which the specs are written can be interpreted to imply that you shouldn't do it
