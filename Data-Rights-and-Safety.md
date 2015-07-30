@@ -2,6 +2,8 @@ Session Leader: Lorinda Brandon
 
 Attendees: Jason Hammond, Ryan Galen
 
+We've entered a time when data is shared between systems at an alarming rate and often without the knowledge of the consumers. APIs are natural enablers of this transaction so it seems important that we take a hard look at the mechanisms we put in place to transfer and track data, as well as how we communicate to the end-users and protect them from data abuse.
+
 * Has technology outpaced the legal system?
 * Recent 23nMe example of a developer using their public API to block people from viewing his website based on their genetic profile
 
