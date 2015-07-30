@@ -43,7 +43,7 @@ Are you a session convener? Here is a [[Sample Page]].
 
 ### 1:30 PM - 3:00 PM
 
-* [[Session Name]]
+* [[Nouns, Verbs, and Interjections Naming Resources]] (Room #1)
 * [[Session Name]]
 * [[Session Name]]
 * [[API User Experience and SSO]] (Room #6)
