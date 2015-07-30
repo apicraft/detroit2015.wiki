@@ -1,4 +1,5 @@
 Session Leader: Lorinda Brandon
+
 Attendees: Jason Hammond, Ryan Galen
 
 * Has technology outpaced the legal system?
