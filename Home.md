@@ -32,7 +32,7 @@ Are you a session convener? Here is a [[Sample Page]].
 
 ### 9:00 - 10:30
 * [[3rd-Party API Consumption]] (Room #6)
-* [[Session Name]]
+* [[Modeling APIs for IoT]]
 * [[Session Name]]
 
 ### 10:30 - 12:00
