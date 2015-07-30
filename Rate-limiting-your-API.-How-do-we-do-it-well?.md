@@ -1,16 +1,18 @@
-#Overview
+Session Leader: Bryan Barnard
+
+**Overview**  
 Talk about providing rate limiting functionality as part of your API. Goal of this talk was to discuss how people are implementing rate limiting and or quotas for their APIs and identify good practices for rate limiting from both a API consumers view and and API providers view. An immediate finding was that all parties believed that it was a good practice to have the ability to rate limit your API and build this in from the start to provide API providers with a mechanism to defend their APIs from intentional or unintentional high request volumes that could lead to infrastructure issues or possible DOS.
 
-## What are we limiting?
+**What are we limiting?**  
 * Requests
 * Data
 
-## Goals / Why
+**Goals / Why**  
 * defend your api and infrastructure
 * upsell / charge for access
 * Finding: Should have some form of rate limiting to have option to protect service and prevent outage.
 
-## Communication to Client
+**Communication to Client**  
 * Terms of service
 * Dev portal providing:
     - documentation
@@ -25,7 +27,7 @@ Talk about providing rate limiting functionality as part of your API. Goal of th
     - Machine Readable
     - Messaging on quota window time
 
-## Downtime/Punish
+**Downtime/Punish** 
 * If charging (quota) provide messaging and begin upcharging for usage over quota
 * if defending:
     - provide warnings
@@ -33,32 +35,32 @@ Talk about providing rate limiting functionality as part of your API. Goal of th
     - tar pit requests (artificial latency) / back pressure 
     - if caching implemented send cache control headers to encourage more time between requests
 
-## Quota Vs. Limit
+**Quota Vs. Limit**
 * If defending then this is an access limit / rate limit
 * if charging for access then this is a quota
 
-## Measure
+**Measure**
 * Requests / time period (i.e., second, hour, etc…)
 * Amount of data (i.e., payload size)
 * Per client
 * Per app, per user
 
-## Cloud providers are now providing rate limiting
+**Cloud providers are now providing rate limiting**  
 * Amazon
 * Google
 * MSFT
 
-## Many API-Gatway Vendors Providing rate limiting
+**Many API-Gatway Vendors Providing rate limiting**  
 * Akana
 * Apigee
 * Mulesoft
 
-## Identify Requester
+**Identify Requester**  
 * Token (OAuth)
 * API Key
 * Crypto (Secure) User Agent for method of Announce Identity so that provider will trust but verify identity
 
-## Build Vs. Buy
+**Build Vs. Buy**  
 * Many vendors and cloud providers now providing rate limiting as a service
 * Good learning experience
 * Open source projects exist that help with implementation
