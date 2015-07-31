@@ -71,8 +71,11 @@ Actions, like relations, are internally registered.  When registered, the action
 In a hypermedia context, we have an abstract representation of a resource as having:
 
     * Parameters (naked data)
+
     * Relations (connections to other resources)
+
     * Actions (details about state transitions you can perform on resources)
+
     * Metadata (description, caching parameters, etc)
 
 In addition, there are at least two other types of representations.  One is for redirects and the other is for
