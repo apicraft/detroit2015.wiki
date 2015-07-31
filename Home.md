@@ -38,7 +38,7 @@ Are you a session convener? Here is a [[Sample Page]].
 ### 10:30 - 12:00
 
 * [Let's Talk 2.0](https://github.com/apicraft/detroit2015/wiki/Lets-Talk-2.0) (Room #0)
-* [Rate limiting. How do we do it well?](https://github.com/apicraft/detroit2015/wiki/Rate-limiting-your-API.-How-do-we-do-it-well%3F) (Room #2)
+* [Rate limiting. How do we do it well?](https://github.com/apicraft/detroit2015/wiki/Rate-limiting-your-API.-How-do-we-do-it-well%3F) (Room #1)
 * [[Session Name]]
 
 ### 1:30 PM - 3:00 PM
