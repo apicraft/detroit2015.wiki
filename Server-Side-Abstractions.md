@@ -68,3 +68,27 @@ Actions, like relations, are internally registered.  When registered, the action
 
 ## Representations
 
+In a hypermedia context, we have an abstract representation of a resource as having:
+
+    * Parameters (naked data)
+    * Relations (connections to other resources)
+    * Actions (details about state transitions you can perform on resources)
+    * Metadata (description, caching parameters, etc)
+
+In addition, there are at least two other types of representations.  One is for redirects and the other is for
+representing errors.
+
+# Clients
+
+We briefly discussed clients.  I have been using [traverson](https://github.com/basti1302/traverson).  I also mentioned [hyres](https://github.com/petejohanson/hy-res),
+[angular-hyres](https://github.com/petejohanson/angular-hy-res) and
+[hyperagent.js](https://github.com/weluse/hyperagent) as other client libraries that I am familiar with.
+
+One of the recurring themes in this and other sessions was about having a complementary discussion about
+**client-side** abstractions.  In particular, one thing I pointed out is that traditional hypermedia types
+drive the client-server interaction to be very "chatty" and to focus on fetching (mostly) one resource at
+a time.  But in order to improve client adoption one thing that clients might find very attractive would
+be the ability to easily specify more complex **queries** on the client side, marshal those up as a single
+request to the server and then have the server traverse the tree of related resources and return specific
+data that the client asked for.  This should, of course, be done using **hypermedia** semantics which means
+that the query should be expressed in terms of relationships in the resource tree.
