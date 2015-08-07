@@ -7,7 +7,7 @@ Mainstream API description languages generally don't have the full set of abstra
 #Base Metamodel for API Modeling
 
 A prototypical metamodel, or abstract syntax, for an API modeling language looks something like this:
-![](https://www.dropbox.com/s/ustoc6dvxsban6a/image001.png?dl=0) 
+![](https://www.dropbox.com/s/ustoc6dvxsban6a/image001.png?raw=1) 
 
 Though Swagger, RAML, API Blueprint and WADL vary in their terminology and structure, they all have these basic concepts and roughly the same quasi-hierarchical relationships shown here.
 
@@ -16,11 +16,11 @@ Next, we looked at Zetta, a framework developed by the IoT team at Apigee.  Zett
 
 # Finite State Machine for a Thermostat 
 We drew a state diagram for a thermostat, and asked how we would model an API for this using Zetta.
-![](https://www.dropbox.com/s/7ycirmznoye8hox/image002.jpg?dl=0) 
+![](https://www.dropbox.com/s/7ycirmznoye8hox/image002.jpg?raw=1) 
 (Note:  the ‘min’ and ‘max’ states were added later in the meeting as an example of how to model constraints.)
 
 Zetta describes the Thermostat something like this: 
-![](https://www.dropbox.com/s/qjya35rqifah50d/image003.jpg?dl=0)
+![](https://www.dropbox.com/s/qjya35rqifah50d/image003.jpg?raw=1)
 * The device is represented as a resource, with the relative URI /device/1234
 * The device has some property values associated with it.
 * It has a specially designated property called “State” that indicates an overall state of the device.
@@ -39,7 +39,7 @@ This could be accommodated globally in the protocol, or on a case-by-case basis,
 
 #Extending the Metamodel
 We distilled this into an extension of our prototypical API description metamodel:
-![](https://www.dropbox.com/s/nq5di95c9hspsf6/image004.jpg?dl=0)
+![](https://www.dropbox.com/s/nq5di95c9hspsf6/image004.jpg?raw=1)
 * DeviceResource is a subtype of Resource.
 * A DeviceResource can have a DeviceType, analogous to the “meta” resource defined in Zetta.
 * The DeviceResource (or its DeviceType) can specify States, Actions, and Allowed Actions.  Allowed actions associate a state with actions allowed while the device is in that state.
