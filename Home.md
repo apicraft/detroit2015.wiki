@@ -50,7 +50,7 @@ Are you a session convener? Here is a [[Sample Page]].
 
 ### 3:00 - 4:30
 
-* [[HTML for APIs]] (Room #5)
+* [HTML for APIs] (http://blog.sgo.to/2015/09/json-ish.html)
 * [[Session Name]]
 * [[Session Name]]
 * [[Session Name]]
