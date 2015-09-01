@@ -24,7 +24,7 @@ Are you a session convener? Here is a [[Sample Page]].
 
 ### 3:00 - 4:30
 
-* [[Vocabulary Negotiation]] (Room #5)
+* [Vocabulary Negotiation] (http://blog.sgo.to/2015/09/vocabulary-negotiation.html)
 * [[Session Name]]
 * [[Session Name]]
 
